@@ -1,1 +1,1 @@
-# trangweb_banhangthoitrang.githup.io
+# trangweb_banhangthoitrang.github.io
